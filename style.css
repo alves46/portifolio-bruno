@@ -1,0 +1,237 @@
+/* =========================================
+   1. ESTILOS GLOBAIS E VARIÁVEIS
+   ========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+:root {
+    --cor-fundo: #12121f;
+    --cor-container: #1c1c2e;
+    --cor-texto: #e0e0e0;
+    --cor-destaque: #8a42f5;
+    --gradiente-habilidade: linear-gradient(90deg, #8a42f5, #f542a4);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Rolagem suave ao clicar nos links */
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    overflow-x: hidden; /* Remove a barra de rolagem horizontal */
+}
+
+section {
+    /* Espaçamento padrão para todas as seções */
+    padding: 100px 5%;
+    max-width: 1200px; /* Largura máxima para o conteúdo */
+    margin: 0 auto; /* Centraliza as seções */
+}
+
+h1, h2, h3 {
+    color: #ffffff;
+}
+
+h2 {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* =========================================
+   2. CABEÇALHO E NAVEGAÇÃO
+   ========================================= */
+header {
+    background-color: var(--cor-fundo);
+    padding: 20px 5%;
+    position: fixed; /* Deixa o cabeçalho fixo no topo */
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--cor-destaque);
+}
+
+/* =========================================
+   3. SEÇÃO HERO (APRESENTAÇÃO)
+   ========================================= */
+.hero {
+    display: flex;
+    justify-content: center; /* Centraliza o conteúdo pois não há imagem */
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.hero-imagem {
+    display: none; /* Esconde a div da imagem para não bugar */
+}
+
+.hero-texto h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-texto h2 {
+    font-size: 1.8rem;
+    color: var(--cor-destaque);
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-texto p {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 0 10px;
+    background-color: var(--cor-destaque);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: transform 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.05); /* Efeito de zoom sutil */
+}
+
+/* =========================================
+   4. SEÇÃO DE PROJETOS
+   ========================================= */
+.projetos-grid {
+    display: grid;
+    /* Cria colunas responsivas: no mínimo 300px, no máximo 1 fração do espaço */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card-projeto {
+    background-color: var(--cor-container);
+    padding: 30px;
+    border-radius: 10px;
+    text-align: left;
+    border: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.card-projeto:hover {
+    transform: translateY(-5px);
+    border-color: var(--cor-destaque);
+}
+
+.card-projeto h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.card-projeto .tecnologias {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.card-projeto .tecnologias span {
+    background-color: rgba(138, 66, 245, 0.2);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.8rem;
+}
+
+/* =========================================
+   5. SEÇÃO DE HABILIDADES
+   ========================================= */
+.habilidades-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px 60px; /* Espaço vertical e horizontal */
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.skill p {
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: var(--cor-container);
+    border-radius: 5px;
+}
+
+.progress {
+    height: 100%;
+    background: var(--gradiente-habilidade);
+    border-radius: 5px;
+}
+
+/* =========================================
+   6. SEÇÃO DE CONTATO
+   ========================================= */
+#contato {
+    text-align: center;
+}
+
+#contato ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+#contato ul li {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+#contato a {
+    color: var(--cor-texto);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#contato a:hover {
+    color: var(--cor-destaque);
+    text-decoration: underline;
+}
