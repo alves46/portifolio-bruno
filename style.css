@@ -196,3 +196,28 @@ nav ul li a:hover {
     color: inherit;
     cursor: pointer;
 }
+
+footer {
+    background-color: var(--cor-container);
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.social-links a {
+    color: var(--cor-texto);
+    margin: 0 15px;
+    font-size: 1.8rem;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    color: var(--cor-destaque);
+    transform: translateY(-3px);
+}
+
+.copyrigth {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.7);
+}
